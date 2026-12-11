@@ -82,42 +82,44 @@ generic:
 #   terms#year-end-doubles-league.
 # ---------------------------------------------------------------------
 campaigns:
-  - id: "black-friday-2026"
-    active: true
-    name: "Black Friday 2026"
-    period: "27 - 30 November 2026"
-    summary: "Urban Pickle Black Friday 25% Off Promotion - Terms & Conditions"
-    sections:
-      - heading: "Promotion overview"
-        paragraphs:
-          - "Enjoy 25% off regular rates on eligible court and ball machine bookings at Urban Pickle during the promotional period. Promotional prices apply automatically across Courtsite, official WhatsApp bookings, and walk-in counter bookings. No promo code is required."
-      - heading: "Booking & play validity period"
-        paragraphs:
-          - "Valid exclusively for bookings confirmed and paid in full between 27 November 2026 and 30 November 2026:"
-          - "\t- Courtsite: 27 November 2026 (12:00 AM MYT) to 30 November 2026 (11:59 PM MYT)."
-          - "\t- WhatsApp & Walk-In: During Urban Pickle's official operating/admin hours between 27 November 2026 and 30 November 2026. Unpaid reservations or inquiries sent without completed payment by 11:59 PM on 30 November 2026 will revert to standard rates."
-          - "Applicable for sessions scheduled up to 14 days in advance from the date of booking (valid for play dates between 27 November 2026 and 14 December 2026, subject to slot availability)."
-      - heading: "Eligible services & exclusions"
-        paragraphs:
-          - "Valid only for court bookings and ball machine rentals (corresponding to the core services listed on Courtsite)."
-          - "Strictly excludes add-ons and other venue services, including paddle rentals, pickleballs, private/group coaching sessions, open play/social sessions, tournaments, leagues, private events, food & beverages, and merchandise."
-      - heading: "Pricing & no retroactive application"
-        paragraphs:
-          - "Promotional rates are reflected directly on Courtsite and quoted by our team for WhatsApp/walk-in bookings during the promotional window. Standard rates resume automatically after 30 November 2026."
-          - "Promotional pricing cannot be applied retroactively to existing bookings made prior to 27 November 2026, nor extended to bookings paid after 30 November 2026. Cancelling an existing booking to rebook at promotional rates is strictly not permitted."
-      - heading: "Usage & fair-play limits"
-        paragraphs:
-          - "Bookings are strictly for personal recreational play. Urban Pickle reserves the right to cancel bookings suspected of commercial sub-letting, unauthorized coaching, or bulk slot hoarding."
-      - heading: "Cancellations, refunds & rescheduling"
-        paragraphs:
-          - "All bookings made at Black Friday promotional rates are strictly non-refundable and cannot be exchanged for cash, store credit, or vouchers."
-          - "Any rescheduling requests are subject to Urban Pickle's standard rescheduling notice period and court availability. If a promotional booking is rescheduled to a slot with a higher prevailing rate (e.g., from off-peak to peak hours) or to a play date outside the promotional window (after 14 December 2026), the customer must pay the price difference between the promotional amount paid and the prevailing standard rate."
-      - heading: "Non-stackability & pricing errors"
-        paragraphs:
-          - "Promotional rates are not valid in conjunction with any other ongoing promotions, credit packages, membership discounts, vouchers, or corporate/partner rates. In the event of a system error or unauthorized stacking of additional promo codes on top of Black Friday discounted rates, Urban Pickle reserves the right to cancel the booking (with a refund of the amount paid) or require payment of the price difference prior to play."
-      - heading: "System & platform errors"
-        paragraphs:
-          - "Urban Pickle shall not be held liable for any technical errors, network delays, WhatsApp message delays, or payment gateway failures that prevent a customer from completing a booking and payment within the promotional window."
-      - heading: "Right to amend or terminate"
-        paragraphs:
-          - "Urban Pickle reserves the right to amend, suspend, or terminate this promotion and its Terms & Conditions at any time without prior notice or liability. In the event of any dispute, Urban Pickle's decision shall be final and binding."
+- id: "general-promotion-terms"
+  active: true
+  name: "General Promotion Terms & Conditions"
+  period: "As specified per campaign"
+  summary: "Standard Terms & Conditions applicable to Urban Pickle promotional campaigns unless stated otherwise."
+  sections:
+    - heading: "Promotion overview"
+      paragraphs:
+        - "Eligible promotional offers, discounts, or perks apply to qualifying bookings or services at Urban Pickle during the designated campaign period as announced for each promotion."
+        - "Unless otherwise stated for a specific campaign, promotional rates or benefits apply automatically across Courtsite, official WhatsApp bookings, and walk-in counter bookings, with no promo code required."
+    - heading: "Booking & play validity period"
+      paragraphs:
+        - "Promotional offers apply exclusively to bookings confirmed and paid in full within the stated campaign window:"
+        - "\t- Courtsite: From the stated start time (12:00 AM MYT on the start date) to the stated end time (11:59 PM MYT on the end date), unless otherwise specified."
+        - "\t- WhatsApp & Walk-In: During Urban Pickle's official operating/admin hours within the campaign period. Unpaid reservations, holds, or inquiries submitted without completed payment before the campaign deadline will revert to standard rates."
+        - "Unless stated otherwise in the campaign details, promotional bookings apply to sessions scheduled within Urban Pickle's standard advance booking window (up to 14 days in advance from the booking date), subject to slot availability."
+    - heading: "Eligible services & exclusions"
+      paragraphs:
+        - "Unless specified otherwise for a particular campaign, promotions apply only to eligible core services defined in the campaign announcement (such as court bookings and/or ball machine rentals listed on Courtsite)."
+        - "Unless explicitly included in a campaign's terms, promotions exclude add-ons and other venue services, including paddle rentals, pickleballs, private or group coaching sessions, open play or social sessions, tournaments, leagues, private events, food and beverages, and merchandise."
+    - heading: "Pricing & no retroactive application"
+      paragraphs:
+        - "Promotional pricing or benefits are reflected directly on Courtsite (where applicable) or quoted by Urban Pickle staff for WhatsApp and walk-in bookings during the active campaign window. Standard rates resume automatically once the campaign ends."
+        - "Promotional terms cannot be applied retroactively to existing bookings made before the campaign starts, nor extended to bookings paid after the campaign ends. Cancelling an existing booking to rebook under a promotion is not permitted."
+    - heading: "Usage & fair-play limits"
+      paragraphs:
+        - "Bookings are strictly for personal recreational play unless a campaign explicitly covers group, event, or commercial activity. Urban Pickle reserves the right to cancel bookings suspected of unauthorized commercial sub-letting, unauthorized coaching, or bulk slot hoarding."
+    - heading: "Cancellations, refunds & rescheduling"
+      paragraphs:
+        - "Refund, cancellation, and credit eligibility for promotional bookings follow the specific terms of each campaign. Where a campaign specifies that promotional bookings are non-refundable, bookings cannot be refunded or exchanged for cash, store credit, or vouchers."
+        - "Rescheduling requests are subject to Urban Pickle's standard rescheduling notice period and slot availability. If a promotional booking is rescheduled to a slot with a higher prevailing rate (such as off-peak to peak hours) or outside the permitted play or campaign validity window, the customer must pay the price difference between the amount paid and the prevailing standard rate."
+    - heading: "Non-stackability & pricing errors"
+      paragraphs:
+        - "Unless explicitly permitted, promotional offers cannot be combined or stacked with other ongoing promotions, credit packages, membership discounts, vouchers, or corporate/partner rates."
+        - "If a system error, misconfiguration, or unauthorized stacking of discounts/promo codes occurs, Urban Pickle reserves the right to cancel the affected booking (with a refund of any amount paid) or require payment of the price difference prior to play."
+    - heading: "System & platform errors"
+      paragraphs:
+        - "Urban Pickle is not liable for technical errors, network delays, messaging/WhatsApp delays, or payment gateway failures that prevent a customer from completing a booking and payment within the promotional period."
+    - heading: "Right to amend or terminate"
+      paragraphs:
+        - "Urban Pickle reserves the right to amend, suspend, or terminate any promotion and these Terms & Conditions at any time without prior notice or liability, except where prohibited by applicable law. In the event of a dispute, Urban Pickle's decision is final."
